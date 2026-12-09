@@ -18,10 +18,7 @@ class Build(build):
     @override
     def run(self) -> None:
         BUILD.mkdir(exist_ok=True)
-        # Ubuntu 26.04 compilers default to x86-64-v3, which manylinux wheels reject
-        check_call(  # noqa: S603
-            [SOURCE / 'configure', '--json', 'CFLAGS=-g -Os -march=x86-64'], cwd=BUILD
-        )
+        check_call([SOURCE / 'configure', '--json'], cwd=BUILD)  # noqa: S603
         check_call(['make'], cwd=BUILD)
         super().run()
 
