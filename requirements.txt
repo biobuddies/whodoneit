@@ -30,11 +30,11 @@ cryptography==50.0.1
     # via allowedflare
 cssbeautifier==2.0.3
     # via djlint
-django==6.1.1
+django==6.1.4
     # via
     #   django-plugin-field-day
     #   djp
-django-plugin-field-day @ git+https://github.com/biobuddies/django-plugin-field-day.git@41ac92d47dee91140e1367d621db72be0c4638ff
+django-plugin-field-day @ git+https://github.com/biobuddies/django-plugin-field-day.git@573ea2b2e51c050a9064dd94df024fa4ad56ad14
     # via whodoneit (pyproject.toml)
 django-upgrade==1.32.0
     # via whodoneit (pyproject.toml)
