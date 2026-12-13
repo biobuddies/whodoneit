@@ -30,7 +30,7 @@ cryptography==50.0.1
     # via allowedflare
 cssbeautifier==2.0.3
     # via djlint
-django==6.1.1
+django==6.1.4
     # via
     #   django-plugin-field-day
     #   djp
